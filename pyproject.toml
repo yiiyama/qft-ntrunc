@@ -20,7 +20,7 @@ dependencies = [
     "scipy",
     "jax[cuda12]",
     "qiskit",
-    "qiskit-aer-gpu"
+    "qiskit-aer"
 ]
 
 [project.urls]
